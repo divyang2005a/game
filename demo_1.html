@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FORM</title>
+</head>
+<body>
+    <nav>
+        <a href="demo_1.html" style="text-decoration: none;">Home</a> |
+        <a href="demo_2.html">About</a> |
+        <a href="demo_3.html">Contact</a>
+    </nav>
+    <h1>basic html form</h1>
+    <form method="get">
+        <label for="fname">First Name:</label>
+        <input type="text" id="fname" name="fname" placeholder="First Name"><br><br>
+        <label for="lname">Last Name:</label>
+        <input type="text" id="lname" name="lname" placeholder="Last Name"><br><br>
+        <label>Gender:</label> 
+        Male<input type="radio" id="male" name="gender" value="male">
+        Female<input type="radio" id="female" name="gender" value="female"><br><br>
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob"><br><br>
+        <label for="add">Address:</label>
+        <textarea id="add" name="add" rows="2" cols="20" placeholder="Enter your address here..."></textarea><br><br>
+        <label for="hob">Hobbies:</label>
+        Singing<input type="checkbox" id="singing" name="hobbies" value="singing">
+        Dancing<input type="checkbox" id="dancing" name="hobbies" value="dancing">
+        Reading<input type="checkbox" id="reading" name="hobbies" value="reading"><br><br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email"><br><br>
+        <label for="pwd">Password:</label>
+        <input type="password" id="pwd" name="pwd" placeholder="Enter your password"><br><br>
+        <label for="c_pwd">Confirm Password:</label>
+        <input type="password" id="c_pwd" name="c_pwd" placeholder="Confirm your password"><br><br>
+        <button type="submit">Submit</button>
+    </form>
+    <div>
+        <ul>
+            <li>name</li>
+            <li>email</li>
+            <li>gender</li>
+            <li>dob</li>
+            <li>address</li>
+            <li>hobbies</li>
+        </ul>
+    </div>
+    <div>
+        <ol>
+            <li>name</li>
+            <li>email</li>
+            <li>gender</li>
+            <li>dob</li>
+            <li>address</li>
+            <li>hobbies</li>
+        </ol>
+    </div>
+    <audio>
+        <source src="#.mp3" type="audio/mpeg">
+    </audio>
+
+    <p><b>my</b> name is <i>divyang .</i> i am <del>college</del><span style="color: aqua;"> student</span></p>
+
+    <details>
+        <summary>read more</summary>
+        <p>I am a web developer.</p>
+    </details>
+</body>
+</html>
